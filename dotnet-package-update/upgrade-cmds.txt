@@ -1,0 +1,19 @@
+PS C:\code\_real-name\bug-repros\dotnet-package-update> dotnet package update --project .\Example.Tests\Example.Tests.csproj -v diagnostic
+System.InvalidCastException: Specified cast is not valid.
+   at System.CommandLine.Binding.ArgumentConverter.ConvertObject(ArgumentResult argumentResult, Type type, Object value)
+   at System.CommandLine.Binding.ArgumentConverter.ConvertIfNeeded(ArgumentConversionResult conversionResult, Type toType)
+   at System.CommandLine.Parsing.OptionResult.GetValueOrDefault[T]()
+   at System.CommandLine.Parsing.SymbolResult.GetValue[T](String name)
+   at Microsoft.DotNet.Cli.Extensions.ParseResultExtensions.SafelyGetValueForOption[T](ParseResult parseResult, String name)
+   at Microsoft.DotNet.Cli.Telemetry.TelemetryFilter.LogVerbosityForAllTopLevelCommand(ICollection`1 result, ParseResult parseResult, String topLevelCommandName, Dictionary`2 measurements)
+   at Microsoft.DotNet.Cli.Telemetry.TelemetryFilter.Filter(Object objectToFilter)
+   at Microsoft.DotNet.Cli.Utils.TelemetryEventEntry.SendFiltered(Object o)
+   at Microsoft.DotNet.Cli.Program.ProcessArgs(String[] args, TimeSpan startupTime)
+   at Microsoft.DotNet.Cli.Program.Main(String[] args)
+PS C:\code\_real-name\bug-repros\dotnet-package-update> dotnet package update --project .\Example.Tests\Example.Tests.csproj              
+Updating outdated packages in C:\code\_real-name\bug-repros\dotnet-package-update\Example.Tests\Example.Tests.csproj.
+  Example.Core:
+    Updated xunit.runner.visualstudio 3.1.3 to 3.1.4.
+    Updated xunit.v3 3.0.0 to 3.0.1.
+
+Updated 2 packages in 3 scanned packages.
