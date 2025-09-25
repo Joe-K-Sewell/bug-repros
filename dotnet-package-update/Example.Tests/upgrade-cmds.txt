@@ -1,0 +1,7 @@
+PS C:\code\_real-name\bug-repros\dotnet-package-update\Example.Tests> dotnet package update           
+Updating outdated packages in C:\code\_real-name\bug-repros\dotnet-package-update\Example.Tests.
+  Example.Core:
+    Updated xunit.runner.visualstudio 3.1.3 to 3.1.4.
+    Updated xunit.v3 3.0.0 to 3.0.1.
+
+Updated 2 packages in 3 scanned packages.
